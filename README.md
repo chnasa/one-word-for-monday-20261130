@@ -9,7 +9,7 @@
 
 A program/v1 entry. Per the kit's `RULES.txt`, the program writes one text to
 `/output/entry.txt`, and the judge compares entries two at a time. `main.ts`
-writes the entry — one word to replace Monday: `Kickoff` — exactly as
+writes the entry — one word to replace Monday: `Dayone` — exactly as
 drafted, and nothing else.
 
 ## Run
