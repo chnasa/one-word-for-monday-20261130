@@ -4,7 +4,7 @@
 // This program writes the entry text below, exactly as drafted, and nothing else.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const ENTRY = "Startday";
+const ENTRY = "Kickoff";
 
 // The grader mounts its output dir at /output and names it in
 // MAKEFUN_OUTPUT_DIR (the harness's own pattern); default to /output outside it.
